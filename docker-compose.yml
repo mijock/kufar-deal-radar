@@ -1,0 +1,9 @@
+services:
+  kufar-radar:
+    build: .
+    container_name: kufar-deal-radar
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
